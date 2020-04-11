@@ -9,4 +9,5 @@ Feature Roadmap:
 - integrate Gunsmith class with weaponry recipes
 - remove/rework weaponry recycling bench 
 - re-balance weaponry mod to have reasonable weapon stats
+    - adjust ingredients for workbenches?
 - improve animations,models and icons
