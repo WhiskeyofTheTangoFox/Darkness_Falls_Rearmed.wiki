@@ -10,5 +10,7 @@ Feature Roadmap:
 - remove/rework weaponry recycling bench 
     - remove/replace scrap ammo/mods/guns mechanic
 - re-balance weaponry mod to have reasonable weapon stats
-    - adjust ingredients for workbenches?
+     - 6
+     - limit types of receivers to different guns
+     - give different ammo types unique value
 - improve animations,models and icons
